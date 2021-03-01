@@ -1,0 +1,1 @@
+To shut down, close the main CC window, then close the the FMP24 oscilloscope box and all the other windows will close too.
